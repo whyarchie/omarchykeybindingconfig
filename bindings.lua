@@ -31,8 +31,8 @@
 for workspace = 1, 10 do
   local key = "code:" .. tostring(workspace + 9)
   local ws = tostring(workspace)
-  o.rebind("SUPER + " .. key, "Switch to workspace " .. ws, hl.dsp.focus({ workspace = ws }))
-  o.rebind("SUPER + SHIFT + " .. key, "Move window to workspace " .. ws, hl.dsp.window.move({ workspace = ws, follow = true }))
+  o.rebind("SUPER + " .. key, "Switch to workspace " .. ws, o.workspaces.focus(workspace))
+  o.rebind("SUPER + SHIFT + " .. key, "Move window to workspace " .. ws, o.workspaces.move_window(workspace))
   o.rebind("SUPER + SHIFT + ALT + " .. key, "Move window silently to workspace " .. ws, hl.dsp.window.move({ workspace = ws, follow = false }))
 end
 

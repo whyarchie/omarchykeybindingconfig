@@ -53,3 +53,11 @@
 --     column_width = 0.97,
 --   },
 -- })
+
+-- Keep the mouse cursor visible when typing / using keybindings, so it's
+-- always clear which monitor it's on after switching workspaces.
+hl.config({
+  cursor = {
+    hide_on_key_press = false,
+  },
+})
